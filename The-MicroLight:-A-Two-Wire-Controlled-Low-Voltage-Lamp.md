@@ -1,5 +1,3 @@
-Welcome to the microlight wiki!
-
 The project is an attempt to show what can be done with modest resources to build a
 dimmable low-voltage lighting system as a hobby project. It is based on the
 ESP8266-based WemosD1 Mini device, available from many sources at around $5,
